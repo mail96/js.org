@@ -1669,6 +1669,7 @@ var cnames_active = {
   "jinju": "simmo.github.io/jinju",
   "jjlc": "k-yak.github.io/JJLC", // noCF? (don´t add this in a new PR)
   "jk": "joname1.github.io",
+  "jktspot": "cname.vercel-dns.com", // noCF
   "job": "izemil.github.io/job",
   "jobs": "alias.zeit.co", // noCF
   "joe": "joeleeofficial.github.io/joe",
